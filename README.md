@@ -64,3 +64,4 @@ inactivity * 0.20 +
 uninsured * 0.15 -
 checkup * 0.05
 ```
+# diabetesmirror
